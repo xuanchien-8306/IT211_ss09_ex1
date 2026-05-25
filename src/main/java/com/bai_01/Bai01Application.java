@@ -1,0 +1,19 @@
+package com.bai_01;
+
+import org.springframework.boot.SpringApplication;
+import org.springframework.boot.autoconfigure.SpringBootApplication;
+
+@SpringBootApplication
+public class Bai01Application {
+
+    public static void main(String[] args) {
+        SpringApplication.run(Bai01Application.class, args);
+
+        FlashSaleService service = new FlashSaleService();
+
+        service.applyDiscount("U001", "SALE50");
+
+        service.applyDiscount("U002", "ERROR");
+    }
+
+}
